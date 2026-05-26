@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "tb_produtos.sln",
+    "projects": [
+      "ProjetoProdutos.csproj"
+    ]
+  }
+}
